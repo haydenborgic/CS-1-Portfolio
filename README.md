@@ -1,7 +1,7 @@
 # Computer Science I
 Projects created in Computer Science I
 
-My name is Hayden Borgic. This portfolio includes project I completed in Computer Science I.
+My name is Hayden Borgic. This portfolio includes projects I completed in Computer Science I.
 
 ## Skills Practiced:
 - Variables
