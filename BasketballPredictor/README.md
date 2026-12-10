@@ -18,5 +18,8 @@ This program is designed to predict the winner of basketball games during the 20
 - Using custom classes to store team data that way teams can be compared much quicker
 - Changing the point formulation to account for data deviation by quatile
 
+## Screenshot
+
+
 ## Author
 Created by Hayden Borgic as part of my Computer Science I honors course work.
