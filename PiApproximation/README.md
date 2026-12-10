@@ -18,5 +18,8 @@ This program asks the user for an error tolerance and then returns a pi approxim
 - Making sure to properly insert equations
 - Using pseudocode effectively to map programs
 
+## Screenshot
+
+
 ## Hayden Borgic
 Created by Hayden Borgic as part of my Computer Science I course-work.
