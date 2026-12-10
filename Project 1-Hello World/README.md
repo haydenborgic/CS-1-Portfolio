@@ -20,5 +20,8 @@ This is my first Python program. It prints a message to the screen.
 - Print a personalized greeting
 - Add comments
 
+## Screenshot
+
+
 ## Author
 Created by Hayden Borgic as part of my Computer Science I course work.
