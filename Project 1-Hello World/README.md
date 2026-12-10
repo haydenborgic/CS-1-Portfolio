@@ -21,6 +21,7 @@ This is my first Python program. It prints a message to the screen.
 - Add comments
 
 ## Screenshot
+<img width="953" height="420" alt="HelloWorld" src="https://github.com/user-attachments/assets/9d92c0ed-6245-4668-980b-9cae6eaf710e" />
 
 
 ## Author
