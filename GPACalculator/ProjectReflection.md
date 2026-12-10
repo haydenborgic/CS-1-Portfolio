@@ -11,6 +11,7 @@ I learned how to make user inputs into a class object and store them in a list f
 
 ## Hardest Part
 The hardest part of this project was formatting my custom class and methods. It was very easy to misuse .self or @properties or forget when to put an attached variable.
+
 ## What I Would Improve
 If I were to improve on this program I would put all of the course objects into a table so you can see the grade and credits for each individual class all at once.
 
