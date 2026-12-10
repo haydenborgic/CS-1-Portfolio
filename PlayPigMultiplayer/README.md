@@ -27,6 +27,11 @@ prints that everyone loses. If a player wins, the players name is printed. If th
 - Create better pseudocode and game plan before any coding begins
 
 ## Screenshots
+<img width="827" height="424" alt="PlayPig SC1" src="https://github.com/user-attachments/assets/8843c674-9777-40d3-a8ea-e4c12456c76b" />
+<img width="433" height="94" alt="PlayPig SC4" src="https://github.com/user-attachments/assets/b17f3806-2ab8-4825-89fc-71c0f087fe3f" />
+<img width="623" height="146" alt="PlayPig SC3" src="https://github.com/user-attachments/assets/beeca72b-46af-415b-8d8e-d41a53541389" />
+<img width="653" height="302" alt="PlayPig SC2" src="https://github.com/user-attachments/assets/de039bc9-87a3-4578-a458-65987f80ad45" />
+<img width="578" height="322" alt="PlayPig SC 5" src="https://github.com/user-attachments/assets/9c8ad557-e2e5-4c10-ad57-2537eda285b4" />
 
 
 ## Hayden Borgic
