@@ -19,6 +19,7 @@ This program asks the user for an error tolerance and then returns a pi approxim
 - Using pseudocode effectively to map programs
 
 ## Screenshot
+<img width="954" height="556" alt="PiApproximation" src="https://github.com/user-attachments/assets/b6e5a584-8517-4f3e-99b2-deee2ac7d374" />
 
 
 ## Hayden Borgic
