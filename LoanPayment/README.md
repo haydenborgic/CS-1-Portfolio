@@ -24,5 +24,8 @@ the interest and principal.
 - I'd like to become better at formatting my displays
 - I'd like to ensure my coding is neat and using good practices
 
+## Screenshots
+
+
 ## Author
 Created by Hayden Borgic as part of my Computer Science I course work.
