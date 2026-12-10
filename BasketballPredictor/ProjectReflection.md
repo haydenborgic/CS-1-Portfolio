@@ -7,19 +7,13 @@ Basketball Predictor
 I chose this project because it is my only program that was not made from using in class time. It was a part of my honors course work. It was heavy on statistic work and had a lot of work outside of the program as well. I had to collect a lot of data that was used to influence the design of my program. It was one of the 4 programs I had written for this project, all of which were based off of a similar format.
 
 ## What I learned
-- Ways python can be used to perform statistical analysis
-- How external data can influence program design
-- Learning to improve a program one version at a time
+From this project I learned how python can be used to perform statistical analysis, how external data can influence program design, and how to improve a program one version at a time.
 
 ## Hardest Part
-- Thinking of ways to compare teams statistically
-- Collecting accurate data to test my program
-- Choosing a good data set to base my program around
+The hardest part of this program was collecting real world data and finding a way to make it applicable into my program. It was also hard to take stats and use them to predict the outcome of a basketball game.
 
 ## What I Would Improve
-- Use classes to store a teams statistics rather than imputing them a million times
-- Use quartiles to effect my point equation so it can make up for deviation of data
-- Weigh the stats based on their correlation to a win (I had the multiplier set in place but didn't use it)
+If I were to improve on this program I would input all of the team data into the program itself and then have the user pick the teams rather than having to input team data every time. I would create a Team class that allows this. I would also use quartiles to influence my point equation so that it can make up for data distribution. I would have also used a point multiplier to weigh certain stats more based upon their correlation to winning a game. I had this multiplier in the program but never took the time to dial it in.
 
 ## Skills Demonstrated
 - Implementing math into python
