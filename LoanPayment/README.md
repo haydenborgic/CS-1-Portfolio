@@ -25,7 +25,8 @@ the interest and principal.
 - I'd like to ensure my coding is neat and using good practices
 
 ## Screenshots
-
+<img width="830" height="448" alt="LoanPayment2" src="https://github.com/user-attachments/assets/38ef9a1a-101a-4598-a72a-9294ff5de381" />
+<img width="830" height="432" alt="LoanPayment1" src="https://github.com/user-attachments/assets/a2ea355d-368a-4f33-8f9b-dc17f1e714f3" />
 
 ## Author
 Created by Hayden Borgic as part of my Computer Science I course work.
