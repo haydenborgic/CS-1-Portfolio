@@ -14,5 +14,8 @@ This program uses custom classes and methods. It takes the users information and
 ## Future Improvements
 - Using custom classes to store data rather than wiping it right after
 
+## Screenshot
+<img width="436" height="255" alt="UserInformationSS1" src="https://github.com/user-attachments/assets/efb5329f-8818-4f82-987b-7c0c87ad8564" />
+
 ## Author
 Created by Hayden Borgic as part of my Computer Science I course work
