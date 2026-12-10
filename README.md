@@ -13,3 +13,7 @@ My name is Hayden Borgic. This portfolio includes projects I completed in Comput
 - File handling
 - Object-oriented programming basics
 
+## Favorite Programs
+- Basketball Predictor
+- GPA Calculator
+- Play Pig Multiplayer
