@@ -16,7 +16,7 @@ This program will prompt the user for how many classes they are taking. It then 
 ## Future Improvements
 - Be able to write custom classes without any additional information
 
-## Screenshots
+## Screenshot
 <img width="310" height="412" alt="GPACalcSS1" src="https://github.com/user-attachments/assets/0c0d0367-5e4a-4414-b181-0e5c91a0a88a" />
 
 
