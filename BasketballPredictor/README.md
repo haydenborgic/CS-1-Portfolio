@@ -18,7 +18,9 @@ This program is designed to predict the winner of basketball games during the 20
 - Using custom classes to store team data that way teams can be compared much quicker
 - Changing the point formulation to account for data deviation by quatile
 
-## Screenshot
+## Screenshots
+<img width="755" height="421" alt="PredictorSS1" src="https://github.com/user-attachments/assets/19e264ac-10ed-420c-8742-9484374cacc1" />
+<img width="703" height="196" alt="PredictorSS2" src="https://github.com/user-attachments/assets/d56f2dba-cc22-4769-a712-5395855f6bec" />
 
 
 ## Author
