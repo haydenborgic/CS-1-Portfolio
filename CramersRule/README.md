@@ -17,5 +17,10 @@
 - I want to better understand how to use 2d list to organize and use data
 - Better understand local and global scope
 
+## Screenshots
+<img width="519" height="164" alt="CramerSS1" src="https://github.com/user-attachments/assets/4b004c56-3574-4c8d-a8a3-93b168dcbea4" />
+<img width="518" height="160" alt="CramerSS2" src="https://github.com/user-attachments/assets/fa8dbef2-0d58-44ed-8925-c3be04b13d74" />
+
+
 ## Hayden Borgic
 Created by Hayden Borgic as part of my Computer Science I course-work.
