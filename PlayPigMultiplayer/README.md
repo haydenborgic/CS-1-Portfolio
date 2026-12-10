@@ -26,6 +26,8 @@ prints that everyone loses. If a player wins, the players name is printed. If th
 - PICK BETTER VARIABLE NAMES
 - Create better pseudocode and game plan before any coding begins
 
+## Screenshots
+
 
 ## Hayden Borgic
 Created by Hayden Borgic as part of my Computer Science I couse-work.
